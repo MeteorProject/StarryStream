@@ -1,0 +1,632 @@
+{
+  "model": "htdemucs",
+  "parameters": 41984000,
+  "groups": {
+    "MUSDB50": {
+      "count": 50,
+      "meanVocalSDR": 8.678289721258615,
+      "medianVocalSDR": 9.378943188135292,
+      "meanAccompSDR": 15.306666526745044,
+      "meanSilentLeakDB": -37.17058385678766,
+      "silentLeakCount": 50
+    },
+    "CN8": {
+      "count": 8,
+      "meanVocalSDR": 8.651143960734853,
+      "medianVocalSDR": 8.606440744550692,
+      "meanAccompSDR": 12.402240263081627,
+      "meanSilentLeakDB": -37.7266383125329,
+      "silentLeakCount": 5
+    },
+    "JP8": {
+      "count": 8,
+      "meanVocalSDR": 7.645645073760848,
+      "medianVocalSDR": 7.434229242126587,
+      "meanAccompSDR": 11.501359018016863,
+      "meanSilentLeakDB": -58.3725035484789,
+      "silentLeakCount": 2
+    },
+    "VOCALOID8": {
+      "count": 8,
+      "meanVocalSDR": 8.061079776908851,
+      "medianVocalSDR": 7.655750786282626,
+      "meanAccompSDR": 10.611736700060495,
+      "meanSilentLeakDB": -35.17220721155479,
+      "silentLeakCount": 4
+    }
+  },
+  "songs": [
+    {
+      "group": "MUSDB50",
+      "track": "AM Contra - Heart Peripheral",
+      "durationSec": 210.1057596371882,
+      "vocalSDR": 11.461562955432992,
+      "accompSDR": 16.840742377693,
+      "silentLeakDB": -38.47979776980599
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Al James - Schoolboy Facination",
+      "durationSec": 200.52678004535147,
+      "vocalSDR": 7.408099284434289,
+      "accompSDR": 8.690843078357686,
+      "silentLeakDB": -38.77477789822414
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Angels In Amplifiers - I'm Alright",
+      "durationSec": 179.59374149659865,
+      "vocalSDR": 11.085751851909787,
+      "accompSDR": 14.113851669952787,
+      "silentLeakDB": -44.55008156368274
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Arise - Run Run Run",
+      "durationSec": 219.39285714285714,
+      "vocalSDR": 11.650428120685614,
+      "accompSDR": 20.1982615946862,
+      "silentLeakDB": -51.131950908281745
+    },
+    {
+      "group": "MUSDB50",
+      "track": "BKS - Bulldozer",
+      "durationSec": 337.0401814058957,
+      "vocalSDR": 8.7614899083024,
+      "accompSDR": 16.692264037565664,
+      "silentLeakDB": -36.06333631802244
+    },
+    {
+      "group": "MUSDB50",
+      "track": "BKS - Too Much",
+      "durationSec": 220.12498866213153,
+      "vocalSDR": 11.97918363209068,
+      "accompSDR": 17.03558796208301,
+      "silentLeakDB": -26.087575166403596
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Ben Carrigan - We'll Talk About It All Tonight",
+      "durationSec": 254.9107029478458,
+      "vocalSDR": 5.872756126375735,
+      "accompSDR": 12.948476202947719,
+      "silentLeakDB": -52.44924195561786
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Bobby Nobody - Stitch Up",
+      "durationSec": 221.25,
+      "vocalSDR": 10.032084401935748,
+      "accompSDR": 15.699267038784775,
+      "silentLeakDB": -43.37087499868866
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Buitraker - Revo X",
+      "durationSec": 275.82589569160996,
+      "vocalSDR": 5.1353914876701925,
+      "accompSDR": 14.747331881129428,
+      "silentLeakDB": -35.143560250457014
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Carlos Gonzalez - A Place For Us",
+      "durationSec": 250.21875283446713,
+      "vocalSDR": 7.979102652995644,
+      "accompSDR": 9.932438410336985,
+      "silentLeakDB": -24.12162684133675
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Cristina Vane - So Easy",
+      "durationSec": 254.13392290249433,
+      "vocalSDR": 10.900662496153009,
+      "accompSDR": 15.033824831923111,
+      "silentLeakDB": -25.51526297643662
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Detsky Sad - Walkie Talkie",
+      "durationSec": 190.4821315192744,
+      "vocalSDR": 4.578186938088065,
+      "accompSDR": 12.863591920963186,
+      "silentLeakDB": -14.970003249467208
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Enda Reilly - Cur An Long Ag Seol",
+      "durationSec": 186.9955328798186,
+      "vocalSDR": 11.447458005943535,
+      "accompSDR": 15.5105219273024,
+      "silentLeakDB": -34.81166802150803
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Forkupines - Semantics",
+      "durationSec": 273.58482993197276,
+      "vocalSDR": 8.51977083250593,
+      "accompSDR": 17.052515669670047,
+      "silentLeakDB": -35.48912314950373
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Georgia Wonder - Siren",
+      "durationSec": 430.3750113378685,
+      "vocalSDR": 5.970240175526507,
+      "accompSDR": 12.753961386061885,
+      "silentLeakDB": -20.52358555268377
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Girls Under Glass - We Feel Alright",
+      "durationSec": 317.2812471655329,
+      "vocalSDR": 6.36795144084434,
+      "accompSDR": 17.34290202715589,
+      "silentLeakDB": -39.47385714018602
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Hollow Ground - Ill Fate",
+      "durationSec": 141.67410430839,
+      "vocalSDR": 7.767376131194882,
+      "accompSDR": 18.975169233041584,
+      "silentLeakDB": -57.29692040252356
+    },
+    {
+      "group": "MUSDB50",
+      "track": "James Elder & Mark M Thompson - The English Actor",
+      "durationSec": 205.47321995464853,
+      "vocalSDR": 7.82622051306512,
+      "accompSDR": 11.06778390241194,
+      "silentLeakDB": -45.136809072254636
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Juliet's Rescue - Heartbeats",
+      "durationSec": 267.65179138322,
+      "vocalSDR": 9.952931647576426,
+      "accompSDR": 17.317230575293458,
+      "silentLeakDB": -51.0484146702888
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Little Chicago's Finest - My Own",
+      "durationSec": 281.61160997732424,
+      "vocalSDR": 9.37146422355654,
+      "accompSDR": 15.478293791807967,
+      "silentLeakDB": -0.4943651549752548
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Louis Cressy Band - Good Time",
+      "durationSec": 292.82142857142856,
+      "vocalSDR": 10.362752093566503,
+      "accompSDR": 18.07941621696842,
+      "silentLeakDB": -23.23316427097522
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Lyndsey Ollard - Catching Up",
+      "durationSec": 227.42857142857142,
+      "vocalSDR": 11.259476606083908,
+      "accompSDR": 11.016299007146873,
+      "silentLeakDB": -25.993807680588365
+    },
+    {
+      "group": "MUSDB50",
+      "track": "M.E.R.C. Music - Knockout",
+      "durationSec": 270.0,
+      "vocalSDR": 10.553464364501,
+      "accompSDR": 12.264964147830788,
+      "silentLeakDB": -41.88767407096393
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Moosmusic - Big Dummy Shake",
+      "durationSec": 198.85714285714286,
+      "vocalSDR": 11.164301536126636,
+      "accompSDR": 16.644150306668934,
+      "silentLeakDB": -39.657668286628166
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Motor Tapes - Shore",
+      "durationSec": 246.72321995464853,
+      "vocalSDR": 9.386422152714045,
+      "accompSDR": 13.235375516743545,
+      "silentLeakDB": -28.488505684460886
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Mu - Too Bright",
+      "durationSec": 272.16517006802724,
+      "vocalSDR": 10.173130957053719,
+      "accompSDR": 15.549464541575265,
+      "silentLeakDB": -51.72562861958654
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Nerve 9 - Pray For The Rain",
+      "durationSec": 343.7142857142857,
+      "vocalSDR": 8.471925022062054,
+      "accompSDR": 12.497468324164789,
+      "silentLeakDB": -36.91402338347649
+    },
+    {
+      "group": "MUSDB50",
+      "track": "PR - Happy Daze",
+      "durationSec": 162.70222222222222,
+      "vocalSDR": 1.2050150550805325,
+      "accompSDR": 26.992941733696334,
+      "silentLeakDB": -44.69827610740991
+    },
+    {
+      "group": "MUSDB50",
+      "track": "PR - Oh No",
+      "durationSec": 76.19448979591837,
+      "vocalSDR": 2.1301699772263034,
+      "accompSDR": 19.19351150481585,
+      "silentLeakDB": -60.67149646755651
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Punkdisco - Oral Hygiene",
+      "durationSec": 221.59820861678006,
+      "vocalSDR": 9.973932053349914,
+      "accompSDR": 21.516307541208132,
+      "silentLeakDB": -26.225111944030427
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Raft Monk - Tiring",
+      "durationSec": 212.2455328798186,
+      "vocalSDR": 5.767370611408982,
+      "accompSDR": 12.284952873736719,
+      "silentLeakDB": -16.842669446731126
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Sambasevam Shanmugam - Kaathaadi",
+      "durationSec": 317.8794557823129,
+      "vocalSDR": 13.743312968468182,
+      "accompSDR": 16.774202756017374,
+      "silentLeakDB": -48.05499344291361
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Secretariat - Borderline",
+      "durationSec": 286.84562358276645,
+      "vocalSDR": 8.481354394704926,
+      "accompSDR": 13.866322037044352,
+      "silentLeakDB": -56.013884239643666
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Secretariat - Over The Top",
+      "durationSec": 251.09587301587302,
+      "vocalSDR": 10.084083927341485,
+      "accompSDR": 18.70217803157739,
+      "silentLeakDB": -60.84850351110126
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Side Effects Project - Sing With Me",
+      "durationSec": 243.68303854875285,
+      "vocalSDR": 12.878282556582741,
+      "accompSDR": 14.69340473795942,
+      "silentLeakDB": -18.30622207495618
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Signe Jakobsen - What Have You Done To Me",
+      "durationSec": 177.39732426303854,
+      "vocalSDR": 11.182763723554807,
+      "accompSDR": 13.682659933138757,
+      "silentLeakDB": -59.2256653777587
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Skelpolu - Resurrection",
+      "durationSec": 395.66292517006804,
+      "vocalSDR": 2.1275680231976337,
+      "accompSDR": 16.63713542365165,
+      "silentLeakDB": -29.429108238395628
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Speak Softly - Broken Man",
+      "durationSec": 253.16018140589568,
+      "vocalSDR": 6.753208993207388,
+      "accompSDR": 16.25222654524031,
+      "silentLeakDB": -37.046622358974744
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Speak Softly - Like Horses",
+      "durationSec": 312.6666666666667,
+      "vocalSDR": 8.800838344298295,
+      "accompSDR": 12.228147765060434,
+      "silentLeakDB": -30.627823365182508
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Doppler Shift - Atrophy",
+      "durationSec": 331.44197278911565,
+      "vocalSDR": 9.485511233701066,
+      "accompSDR": 15.220090707128938,
+      "silentLeakDB": -40.9909424470451
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Easton Ellises (Baumi) - SDRNR",
+      "durationSec": 234.68408163265306,
+      "vocalSDR": 6.5050287244422655,
+      "accompSDR": 10.529853522306707,
+      "silentLeakDB": -16.3797218402011
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Easton Ellises - Falcon 69",
+      "durationSec": 246.99065759637188,
+      "vocalSDR": 4.978978021037299,
+      "accompSDR": 10.69447018958275,
+      "silentLeakDB": -22.656491080767488
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Long Wait - Dark Horses",
+      "durationSec": 305.72092970521544,
+      "vocalSDR": 9.710520559508895,
+      "accompSDR": 15.61188958611748,
+      "silentLeakDB": -49.938612950059934
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Mountaineering Club - Mallory",
+      "durationSec": 244.45981859410432,
+      "vocalSDR": 12.041244020812185,
+      "accompSDR": 20.318482040865543,
+      "silentLeakDB": -43.194959530205125
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Sunshine Garcia Band - For I Am The Moon",
+      "durationSec": 320.2966666666667,
+      "vocalSDR": 10.299743818493072,
+      "accompSDR": 14.242315642867329,
+      "silentLeakDB": -52.766942721551466
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Timboz - Pony",
+      "durationSec": 253.04873015873017,
+      "vocalSDR": 5.492381524433086,
+      "accompSDR": 15.104008300751682,
+      "silentLeakDB": -39.09839981562011
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Tom McKenzie - Directions",
+      "durationSec": 175.85267573696146,
+      "vocalSDR": 10.946955709667028,
+      "accompSDR": 19.58389109001182,
+      "silentLeakDB": -46.861082559919005
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Triviul feat. The Fiend - Widow",
+      "durationSec": 235.10968253968255,
+      "vocalSDR": 9.932304010173326,
+      "accompSDR": 11.319788121018686,
+      "silentLeakDB": -15.193557672749712
+    },
+    {
+      "group": "MUSDB50",
+      "track": "We Fell From The Sky - Not You",
+      "durationSec": 207.89732426303854,
+      "vocalSDR": 6.906788539931771,
+      "accompSDR": 17.013756662170614,
+      "silentLeakDB": -54.0876179928845
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Zeno - Signs",
+      "durationSec": 234.38392290249433,
+      "vocalSDR": 9.047543713914296,
+      "accompSDR": 13.288792011016536,
+      "silentLeakDB": -26.537182596696912
+    },
+    {
+      "group": "CN8",
+      "track": "XMASwu(吴骜) - 我想一个人呆一呆",
+      "durationSec": 159.54546485260772,
+      "vocalSDR": 4.088746849894623,
+      "accompSDR": 12.765291011480745,
+      "silentLeakDB": null
+    },
+    {
+      "group": "CN8",
+      "track": "h3R3 - 忘不掉的你",
+      "durationSec": 172.17392290249433,
+      "vocalSDR": 7.127048293336465,
+      "accompSDR": 13.950180745875917,
+      "silentLeakDB": -24.876429369659352
+    },
+    {
+      "group": "CN8",
+      "track": "呆呆破 - 恶作剧",
+      "durationSec": 204.8995918367347,
+      "vocalSDR": 12.70115931962637,
+      "accompSDR": 13.53624160934232,
+      "silentLeakDB": null
+    },
+    {
+      "group": "CN8",
+      "track": "汪川 - 找",
+      "durationSec": 224.651179138322,
+      "vocalSDR": 6.35623394749819,
+      "accompSDR": 11.42955069905301,
+      "silentLeakDB": null
+    },
+    {
+      "group": "CN8",
+      "track": "葱香科学家（王悠然） - 舍得",
+      "durationSec": 262.1333333333333,
+      "vocalSDR": 11.233815635654075,
+      "accompSDR": 13.672187921747533,
+      "silentLeakDB": -31.537569922838927
+    },
+    {
+      "group": "CN8",
+      "track": "赵栖兑 - 夏天的风",
+      "durationSec": 238.0135827664399,
+      "vocalSDR": 7.6224553787068405,
+      "accompSDR": 10.699180588691615,
+      "silentLeakDB": -52.58342284474274
+    },
+    {
+      "group": "CN8",
+      "track": "郑润泽 - 如果呢",
+      "durationSec": 257.5325170068027,
+      "vocalSDR": 10.489266150767723,
+      "accompSDR": 11.505584024858024,
+      "silentLeakDB": -43.34392652697433
+    },
+    {
+      "group": "CN8",
+      "track": "颜人中 - 嗜好",
+      "durationSec": 284.1139909297052,
+      "vocalSDR": 9.590426110394542,
+      "accompSDR": 11.65970550360386,
+      "silentLeakDB": -36.29184289844917
+    },
+    {
+      "group": "JP8",
+      "track": "LiSA - ソフィリア",
+      "durationSec": 284.0345124716553,
+      "vocalSDR": 7.909970352886262,
+      "accompSDR": 10.917664693741685,
+      "silentLeakDB": -58.63551690545215
+    },
+    {
+      "group": "JP8",
+      "track": "Mili - オリジン",
+      "durationSec": 184.76,
+      "vocalSDR": 9.031073526356991,
+      "accompSDR": 13.483481130694042,
+      "silentLeakDB": -58.10949019150566
+    },
+    {
+      "group": "JP8",
+      "track": "トゲナシトゲアリ - ダレモ",
+      "durationSec": 186.5663038548753,
+      "vocalSDR": 6.609024483712103,
+      "accompSDR": 12.565271832522422,
+      "silentLeakDB": null
+    },
+    {
+      "group": "JP8",
+      "track": "内田彩 ／ 内田真礼 ／ 佐倉綾音 - Deep Blue Townへおいでよ",
+      "durationSec": 198.25394557823128,
+      "vocalSDR": 5.77804691396958,
+      "accompSDR": 10.399560952704395,
+      "silentLeakDB": null
+    },
+    {
+      "group": "JP8",
+      "track": "原田ひとみ ／ 茅野愛衣 ／ 小倉唯 - ココロ=ハレーション",
+      "durationSec": 256.09421768707483,
+      "vocalSDR": 6.8605525328251975,
+      "accompSDR": 9.682796120126476,
+      "silentLeakDB": null
+    },
+    {
+      "group": "JP8",
+      "track": "洲崎綾 - どこまでも響くハラショー",
+      "durationSec": 201.81312925170067,
+      "vocalSDR": 8.948055985437827,
+      "accompSDR": 12.946699180743227,
+      "silentLeakDB": null
+    },
+    {
+      "group": "JP8",
+      "track": "高橋李依 - ぼうやの夢よ",
+      "durationSec": 208.37333333333333,
+      "vocalSDR": 9.069948663531909,
+      "accompSDR": 12.808859684650855,
+      "silentLeakDB": null
+    },
+    {
+      "group": "JP8",
+      "track": "麻枝准 ／ やなぎなぎ - 夏凪ぎ",
+      "durationSec": 278.8705215419501,
+      "vocalSDR": 6.958488131366912,
+      "accompSDR": 9.206538548951798,
+      "silentLeakDB": null
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "MoreanP ／ 洛天依Official - 寄夏予你",
+      "durationSec": 292.88943310657595,
+      "vocalSDR": 10.513014372672231,
+      "accompSDR": 12.78050210056826,
+      "silentLeakDB": -5.258800523296699
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "kawahaze ／ 足立レイ - X-Ray (feat. 足立レイ)",
+      "durationSec": 214.13795918367347,
+      "vocalSDR": 9.35708233653436,
+      "accompSDR": 11.669839266909431,
+      "silentLeakDB": null
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "sasakure.UK ／ GUMI - カラッポカラハート",
+      "durationSec": 189.99857142857144,
+      "vocalSDR": 7.75134125496288,
+      "accompSDR": 6.536902776859723,
+      "silentLeakDB": null
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "二藤部冬馬 ／ 初音ミク - looking for the lights of tomorrow　～虹が架かる町で～",
+      "durationSec": 196.9981859410431,
+      "vocalSDR": 3.8334288433050783,
+      "accompSDR": 7.7105598297577345,
+      "silentLeakDB": -49.472010354819524
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "初音ミク - 未来teatime",
+      "durationSec": 206.5574149659864,
+      "vocalSDR": 7.560160317602373,
+      "accompSDR": 13.607567739248285,
+      "silentLeakDB": -31.229775305746546
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "可不 - クラクラ",
+      "durationSec": 168.08925170068028,
+      "vocalSDR": 6.9964782682120195,
+      "accompSDR": 10.37830804462973,
+      "silentLeakDB": null
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "秋野绫子AyaKo ／ 鏡音リン ／ 鏡音レン - 笑顔色ジェミニ",
+      "durationSec": 206.86904761904762,
+      "vocalSDR": 11.675753855080087,
+      "accompSDR": 12.266508872819355,
+      "silentLeakDB": -54.7282426623564
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "稲葉曇 ／ 歌愛ユキ - アイペース",
+      "durationSec": 176.8099546485261,
+      "vocalSDR": 6.801378966901779,
+      "accompSDR": 9.94370496969144,
+      "silentLeakDB": null
+    }
+  ]
+}

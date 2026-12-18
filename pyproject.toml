@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starry-stream"
+version = "1.0.0"
+description = "StarryStream inference and export code for low-latency causal streaming vocal separation"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Mrs4s" }
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "soundfile>=0.12",
+  "torch>=2.3",
+]
+
+[project.optional-dependencies]
+coreml = [
+  "coremltools>=8.0",
+]
+benchmark = [
+  "coremltools>=9.0",
+  "demucs>=4.0.1",
+  "torchaudio>=2.3",
+]
+
+[project.scripts]
+starry-stream = "starry_stream.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["starry_stream*"]

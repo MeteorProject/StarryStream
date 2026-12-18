@@ -1,0 +1,885 @@
+{
+  "datasetSHA256": "cd2268546fd40722b3e9a419421356db9d993477ad2fea817c0fa8058a5b910d",
+  "groups": {
+    "MUSDB50": {
+      "starry-stream": {
+        "count": 50,
+        "audioSec": 12470.980884353741,
+        "inferSec": 1636.7765438705683,
+        "realtimeFactor": 7.619232405947718,
+        "meanVocalSDR": 9.425664169115842,
+        "medianVocalSDR": 9.68492254535645,
+        "meanAccompSDR": 16.054040974602266,
+        "meanSilentLeakDB": -40.72741734249408,
+        "medianLowestSliderDB": -13.30001467406641,
+        "meanAccompDamageDB": -21.00572850842559
+      },
+      "htdemucs": {
+        "count": 50,
+        "audioSec": 12470.980884353741,
+        "inferSec": 2114.110060315579,
+        "realtimeFactor": 5.898926985141049,
+        "meanVocalSDR": 8.678289721258615,
+        "medianVocalSDR": 9.378943188135292,
+        "meanAccompSDR": 15.306666526745044,
+        "meanSilentLeakDB": -37.17058385678766,
+        "medianLowestSliderDB": -12.332425118195461,
+        "meanAccompDamageDB": -20.023965559291106
+      },
+      "htdemucs_ft": {
+        "count": 50,
+        "audioSec": 12470.980884353741,
+        "inferSec": 2234.641782037914,
+        "realtimeFactor": 5.580751682258733,
+        "meanVocalSDR": 9.007955342050776,
+        "medianVocalSDR": 9.691551348502095,
+        "meanAccompSDR": 15.636332147537205,
+        "meanSilentLeakDB": -40.44973359352088,
+        "medianLowestSliderDB": -12.26904135320726,
+        "meanAccompDamageDB": -20.355721627938337
+      }
+    },
+    "CN8": {
+      "starry-stream": {
+        "count": 8,
+        "audioSec": 1803.0635827664398,
+        "inferSec": 235.80673741735518,
+        "realtimeFactor": 7.6463616032106465,
+        "meanVocalSDR": 8.812134428018046,
+        "medianVocalSDR": 8.902634770610597,
+        "meanAccompSDR": 12.56323073036482,
+        "meanSilentLeakDB": -38.64491281638948,
+        "medianLowestSliderDB": -14.971197441489041,
+        "meanAccompDamageDB": -16.123325004859403
+      },
+      "htdemucs": {
+        "count": 8,
+        "audioSec": 1803.0635827664398,
+        "inferSec": 461.19021446071565,
+        "realtimeFactor": 3.9095876847144715,
+        "meanVocalSDR": 8.651143960734853,
+        "medianVocalSDR": 8.606440744550692,
+        "meanAccompSDR": 12.402240263081627,
+        "meanSilentLeakDB": -37.7266383125329,
+        "medianLowestSliderDB": -15.174903220402399,
+        "meanAccompDamageDB": -15.81158425519855
+      },
+      "htdemucs_ft": {
+        "count": 8,
+        "audioSec": 1803.0635827664398,
+        "inferSec": 221.82703045755625,
+        "realtimeFactor": 8.128241085170334,
+        "meanVocalSDR": 8.892734987261868,
+        "medianVocalSDR": 8.897198516760675,
+        "meanAccompSDR": 12.643831289608642,
+        "meanSilentLeakDB": -42.40206322802565,
+        "medianLowestSliderDB": -15.401814562179842,
+        "meanAccompDamageDB": -16.032693017224375
+      }
+    }
+  },
+  "pairedStarryMinusReference": {
+    "MUSDB50": {
+      "htdemucs": {
+        "count": 50,
+        "meanDeltaDB": 0.7473744478572273,
+        "medianDeltaDB": 0.6999882346146151,
+        "meanDeltaBootstrap95CI": [
+          0.4439460986091532,
+          1.0600829931751699
+        ],
+        "wins": 40,
+        "losses": 10,
+        "winsOverPoint2DB": 38,
+        "lossesOverPoint2DB": 3,
+        "tracksAscendingDelta": [
+          {
+            "track": "Punkdisco - Oral Hygiene",
+            "deltaDB": -2.7304317759248615,
+            "starryDB": 7.243500277425053,
+            "referenceDB": 9.973932053349914
+          },
+          {
+            "track": "Skelpolu - Resurrection",
+            "deltaDB": -1.7420316872825432,
+            "starryDB": 0.3855363359150904,
+            "referenceDB": 2.1275680231976337
+          },
+          {
+            "track": "PR - Oh No",
+            "deltaDB": -0.23565973941177765,
+            "starryDB": 1.8945102378145258,
+            "referenceDB": 2.1301699772263034
+          },
+          {
+            "track": "We Fell From The Sky - Not You",
+            "deltaDB": -0.18163450324248043,
+            "starryDB": 6.725154036689291,
+            "referenceDB": 6.906788539931771
+          },
+          {
+            "track": "Mu - Too Bright",
+            "deltaDB": -0.13267491587221514,
+            "starryDB": 10.040456041181503,
+            "referenceDB": 10.173130957053719
+          },
+          {
+            "track": "Motor Tapes - Shore",
+            "deltaDB": -0.10071161486112068,
+            "starryDB": 9.285710537852925,
+            "referenceDB": 9.386422152714045
+          },
+          {
+            "track": "Side Effects Project - Sing With Me",
+            "deltaDB": -0.0945484594859689,
+            "starryDB": 12.783734097096772,
+            "referenceDB": 12.878282556582741
+          },
+          {
+            "track": "Timboz - Pony",
+            "deltaDB": -0.08842801044111415,
+            "starryDB": 5.403953513991972,
+            "referenceDB": 5.492381524433086
+          },
+          {
+            "track": "Hollow Ground - Ill Fate",
+            "deltaDB": -0.06035358073301822,
+            "starryDB": 7.707022550461864,
+            "referenceDB": 7.767376131194882
+          },
+          {
+            "track": "Girls Under Glass - We Feel Alright",
+            "deltaDB": -0.0528913700843372,
+            "starryDB": 6.315060070760003,
+            "referenceDB": 6.36795144084434
+          },
+          {
+            "track": "Forkupines - Semantics",
+            "deltaDB": 0.08617371833290832,
+            "starryDB": 8.605944550838839,
+            "referenceDB": 8.51977083250593
+          },
+          {
+            "track": "Triviul feat. The Fiend - Widow",
+            "deltaDB": 0.11864012893568265,
+            "starryDB": 10.050944139109008,
+            "referenceDB": 9.932304010173326
+          },
+          {
+            "track": "James Elder & Mark M Thompson - The English Actor",
+            "deltaDB": 0.23036410969850074,
+            "starryDB": 8.056584622763621,
+            "referenceDB": 7.82622051306512
+          },
+          {
+            "track": "Secretariat - Over The Top",
+            "deltaDB": 0.27059218191599577,
+            "starryDB": 10.35467610925748,
+            "referenceDB": 10.084083927341485
+          },
+          {
+            "track": "Juliet's Rescue - Heartbeats",
+            "deltaDB": 0.4394978123258184,
+            "starryDB": 10.392429459902244,
+            "referenceDB": 9.952931647576426
+          },
+          {
+            "track": "Angels In Amplifiers - I'm Alright",
+            "deltaDB": 0.5167148578123477,
+            "starryDB": 11.602466709722135,
+            "referenceDB": 11.085751851909787
+          },
+          {
+            "track": "Zeno - Signs",
+            "deltaDB": 0.5433776239235826,
+            "starryDB": 9.590921337837878,
+            "referenceDB": 9.047543713914296
+          },
+          {
+            "track": "Georgia Wonder - Siren",
+            "deltaDB": 0.5551978680328356,
+            "starryDB": 6.525438043559342,
+            "referenceDB": 5.970240175526507
+          },
+          {
+            "track": "Louis Cressy Band - Good Time",
+            "deltaDB": 0.5632697545480507,
+            "starryDB": 10.926021848114553,
+            "referenceDB": 10.362752093566503
+          },
+          {
+            "track": "Raft Monk - Tiring",
+            "deltaDB": 0.580288828125215,
+            "starryDB": 6.347659439534197,
+            "referenceDB": 5.767370611408982
+          },
+          {
+            "track": "BKS - Bulldozer",
+            "deltaDB": 0.6231626045149987,
+            "starryDB": 9.384652512817398,
+            "referenceDB": 8.7614899083024
+          },
+          {
+            "track": "Speak Softly - Like Horses",
+            "deltaDB": 0.6251575321547556,
+            "starryDB": 9.425995876453051,
+            "referenceDB": 8.800838344298295
+          },
+          {
+            "track": "Carlos Gonzalez - A Place For Us",
+            "deltaDB": 0.6316021111487835,
+            "starryDB": 8.610704764144428,
+            "referenceDB": 7.979102652995644
+          },
+          {
+            "track": "The Doppler Shift - Atrophy",
+            "deltaDB": 0.6914671626849671,
+            "starryDB": 10.176978396386033,
+            "referenceDB": 9.485511233701066
+          },
+          {
+            "track": "Tom McKenzie - Directions",
+            "deltaDB": 0.6963224110015052,
+            "starryDB": 11.643278120668533,
+            "referenceDB": 10.946955709667028
+          },
+          {
+            "track": "M.E.R.C. Music - Knockout",
+            "deltaDB": 0.7036540582277251,
+            "starryDB": 11.257118422728725,
+            "referenceDB": 10.553464364501
+          },
+          {
+            "track": "Ben Carrigan - We'll Talk About It All Tonight",
+            "deltaDB": 0.7046679847969557,
+            "starryDB": 6.57742411117269,
+            "referenceDB": 5.872756126375735
+          },
+          {
+            "track": "AM Contra - Heart Peripheral",
+            "deltaDB": 0.7186836742192302,
+            "starryDB": 12.180246629652222,
+            "referenceDB": 11.461562955432992
+          },
+          {
+            "track": "BKS - Too Much",
+            "deltaDB": 0.7435858126134036,
+            "starryDB": 12.722769444704083,
+            "referenceDB": 11.97918363209068
+          },
+          {
+            "track": "Cristina Vane - So Easy",
+            "deltaDB": 0.7678539782976852,
+            "starryDB": 11.668516474450694,
+            "referenceDB": 10.900662496153009
+          },
+          {
+            "track": "The Long Wait - Dark Horses",
+            "deltaDB": 0.7739675631614489,
+            "starryDB": 10.484488122670344,
+            "referenceDB": 9.710520559508895
+          },
+          {
+            "track": "Detsky Sad - Walkie Talkie",
+            "deltaDB": 0.7787335524556491,
+            "starryDB": 5.356920490543714,
+            "referenceDB": 4.578186938088065
+          },
+          {
+            "track": "Secretariat - Borderline",
+            "deltaDB": 0.79959337406377,
+            "starryDB": 9.280947768768696,
+            "referenceDB": 8.481354394704926
+          },
+          {
+            "track": "The Mountaineering Club - Mallory",
+            "deltaDB": 0.835951329526031,
+            "starryDB": 12.877195350338216,
+            "referenceDB": 12.041244020812185
+          },
+          {
+            "track": "Signe Jakobsen - What Have You Done To Me",
+            "deltaDB": 0.8609180960772918,
+            "starryDB": 12.043681819632098,
+            "referenceDB": 11.182763723554807
+          },
+          {
+            "track": "The Easton Ellises (Baumi) - SDRNR",
+            "deltaDB": 0.8660358483402399,
+            "starryDB": 7.3710645727825055,
+            "referenceDB": 6.5050287244422655
+          },
+          {
+            "track": "Bobby Nobody - Stitch Up",
+            "deltaDB": 0.866437325754724,
+            "starryDB": 10.898521727690472,
+            "referenceDB": 10.032084401935748
+          },
+          {
+            "track": "Speak Softly - Broken Man",
+            "deltaDB": 1.0292484314805979,
+            "starryDB": 7.782457424687986,
+            "referenceDB": 6.753208993207388
+          },
+          {
+            "track": "Buitraker - Revo X",
+            "deltaDB": 1.043890588643972,
+            "starryDB": 6.1792820763141645,
+            "referenceDB": 5.1353914876701925
+          },
+          {
+            "track": "Moosmusic - Big Dummy Shake",
+            "deltaDB": 1.171189638826032,
+            "starryDB": 12.335491174952669,
+            "referenceDB": 11.164301536126636
+          },
+          {
+            "track": "Al James - Schoolboy Facination",
+            "deltaDB": 1.2095880459247565,
+            "starryDB": 8.617687330359045,
+            "referenceDB": 7.408099284434289
+          },
+          {
+            "track": "Nerve 9 - Pray For The Rain",
+            "deltaDB": 1.3069987308129658,
+            "starryDB": 9.77892375287502,
+            "referenceDB": 8.471925022062054
+          },
+          {
+            "track": "Arise - Run Run Run",
+            "deltaDB": 1.38629493256688,
+            "starryDB": 13.036723053252494,
+            "referenceDB": 11.650428120685614
+          },
+          {
+            "track": "The Easton Ellises - Falcon 69",
+            "deltaDB": 1.712180391263395,
+            "starryDB": 6.691158412300694,
+            "referenceDB": 4.978978021037299
+          },
+          {
+            "track": "Enda Reilly - Cur An Long Ag Seol",
+            "deltaDB": 1.8577832824265386,
+            "starryDB": 13.305241288370073,
+            "referenceDB": 11.447458005943535
+          },
+          {
+            "track": "Sambasevam Shanmugam - Kaathaadi",
+            "deltaDB": 1.912713196672037,
+            "starryDB": 15.656026165140219,
+            "referenceDB": 13.743312968468182
+          },
+          {
+            "track": "PR - Happy Daze",
+            "deltaDB": 2.5697541595886078,
+            "starryDB": 3.7747692146691403,
+            "referenceDB": 1.2050150550805325
+          },
+          {
+            "track": "The Sunshine Garcia Band - For I Am The Moon",
+            "deltaDB": 2.9769576682184606,
+            "starryDB": 13.276701486711532,
+            "referenceDB": 10.299743818493072
+          },
+          {
+            "track": "Little Chicago's Finest - My Own",
+            "deltaDB": 3.360685719123344,
+            "starryDB": 12.732149942679884,
+            "referenceDB": 9.37146422355654
+          },
+          {
+            "track": "Lyndsey Ollard - Catching Up",
+            "deltaDB": 4.658891961963111,
+            "starryDB": 15.918368568047018,
+            "referenceDB": 11.259476606083908
+          }
+        ]
+      },
+      "htdemucs_ft": {
+        "count": 50,
+        "meanDeltaDB": 0.4177088270650661,
+        "medianDeltaDB": 0.42090620327065675,
+        "meanDeltaBootstrap95CI": [
+          0.12219317913356131,
+          0.7297162881817189
+        ],
+        "wins": 34,
+        "losses": 16,
+        "winsOverPoint2DB": 32,
+        "lossesOverPoint2DB": 8,
+        "tracksAscendingDelta": [
+          {
+            "track": "Punkdisco - Oral Hygiene",
+            "deltaDB": -2.9981049941048905,
+            "starryDB": 7.243500277425053,
+            "referenceDB": 10.241605271529943
+          },
+          {
+            "track": "Skelpolu - Resurrection",
+            "deltaDB": -1.8027792122740824,
+            "starryDB": 0.3855363359150904,
+            "referenceDB": 2.188315548189173
+          },
+          {
+            "track": "PR - Oh No",
+            "deltaDB": -1.4198087733658973,
+            "starryDB": 1.8945102378145258,
+            "referenceDB": 3.314319011180423
+          },
+          {
+            "track": "Mu - Too Bright",
+            "deltaDB": -0.5433838860218874,
+            "starryDB": 10.040456041181503,
+            "referenceDB": 10.58383992720339
+          },
+          {
+            "track": "Motor Tapes - Shore",
+            "deltaDB": -0.3562146062315339,
+            "starryDB": 9.285710537852925,
+            "referenceDB": 9.641925144084459
+          },
+          {
+            "track": "Side Effects Project - Sing With Me",
+            "deltaDB": -0.3541777780681521,
+            "starryDB": 12.783734097096772,
+            "referenceDB": 13.137911875164924
+          },
+          {
+            "track": "Girls Under Glass - We Feel Alright",
+            "deltaDB": -0.2555890177164981,
+            "starryDB": 6.315060070760003,
+            "referenceDB": 6.570649088476501
+          },
+          {
+            "track": "We Fell From The Sky - Not You",
+            "deltaDB": -0.22435465737209004,
+            "starryDB": 6.725154036689291,
+            "referenceDB": 6.949508694061381
+          },
+          {
+            "track": "Detsky Sad - Walkie Talkie",
+            "deltaDB": -0.1991512382960634,
+            "starryDB": 5.356920490543714,
+            "referenceDB": 5.556071728839777
+          },
+          {
+            "track": "Secretariat - Over The Top",
+            "deltaDB": -0.13397219650398817,
+            "starryDB": 10.35467610925748,
+            "referenceDB": 10.488648305761469
+          },
+          {
+            "track": "Hollow Ground - Ill Fate",
+            "deltaDB": -0.12906377168011485,
+            "starryDB": 7.707022550461864,
+            "referenceDB": 7.836086322141979
+          },
+          {
+            "track": "Timboz - Pony",
+            "deltaDB": -0.12527140485206356,
+            "starryDB": 5.403953513991972,
+            "referenceDB": 5.529224918844036
+          },
+          {
+            "track": "Triviul feat. The Fiend - Widow",
+            "deltaDB": -0.11940655577559944,
+            "starryDB": 10.050944139109008,
+            "referenceDB": 10.170350694884608
+          },
+          {
+            "track": "Georgia Wonder - Siren",
+            "deltaDB": -0.02324206166627718,
+            "starryDB": 6.525438043559342,
+            "referenceDB": 6.548680105225619
+          },
+          {
+            "track": "Forkupines - Semantics",
+            "deltaDB": -0.019274815714524607,
+            "starryDB": 8.605944550838839,
+            "referenceDB": 8.625219366553363
+          },
+          {
+            "track": "Tom McKenzie - Directions",
+            "deltaDB": -0.004996093763645959,
+            "starryDB": 11.643278120668533,
+            "referenceDB": 11.64827421443218
+          },
+          {
+            "track": "Secretariat - Borderline",
+            "deltaDB": 0.16861427228886505,
+            "starryDB": 9.280947768768696,
+            "referenceDB": 9.112333496479831
+          },
+          {
+            "track": "James Elder & Mark M Thompson - The English Actor",
+            "deltaDB": 0.19216390905219338,
+            "starryDB": 8.056584622763621,
+            "referenceDB": 7.864420713711428
+          },
+          {
+            "track": "Juliet's Rescue - Heartbeats",
+            "deltaDB": 0.23707738010827306,
+            "starryDB": 10.392429459902244,
+            "referenceDB": 10.155352079793971
+          },
+          {
+            "track": "Raft Monk - Tiring",
+            "deltaDB": 0.2689213956015504,
+            "starryDB": 6.347659439534197,
+            "referenceDB": 6.078738043932646
+          },
+          {
+            "track": "BKS - Too Much",
+            "deltaDB": 0.3267977332640033,
+            "starryDB": 12.722769444704083,
+            "referenceDB": 12.39597171144008
+          },
+          {
+            "track": "BKS - Bulldozer",
+            "deltaDB": 0.3276417878511957,
+            "starryDB": 9.384652512817398,
+            "referenceDB": 9.057010724966203
+          },
+          {
+            "track": "Angels In Amplifiers - I'm Alright",
+            "deltaDB": 0.3761138408742166,
+            "starryDB": 11.602466709722135,
+            "referenceDB": 11.226352868847918
+          },
+          {
+            "track": "The Long Wait - Dark Horses",
+            "deltaDB": 0.3865213581005449,
+            "starryDB": 10.484488122670344,
+            "referenceDB": 10.097966764569799
+          },
+          {
+            "track": "Bobby Nobody - Stitch Up",
+            "deltaDB": 0.41644390984531654,
+            "starryDB": 10.898521727690472,
+            "referenceDB": 10.482077817845155
+          },
+          {
+            "track": "Zeno - Signs",
+            "deltaDB": 0.42536849669599697,
+            "starryDB": 9.590921337837878,
+            "referenceDB": 9.165552841141881
+          },
+          {
+            "track": "Buitraker - Revo X",
+            "deltaDB": 0.43351512848968543,
+            "starryDB": 6.1792820763141645,
+            "referenceDB": 5.745766947824479
+          },
+          {
+            "track": "The Doppler Shift - Atrophy",
+            "deltaDB": 0.43580084346630343,
+            "starryDB": 10.176978396386033,
+            "referenceDB": 9.74117755291973
+          },
+          {
+            "track": "Ben Carrigan - We'll Talk About It All Tonight",
+            "deltaDB": 0.4827225983994188,
+            "starryDB": 6.57742411117269,
+            "referenceDB": 6.0947015127732715
+          },
+          {
+            "track": "AM Contra - Heart Peripheral",
+            "deltaDB": 0.5029151254368891,
+            "starryDB": 12.180246629652222,
+            "referenceDB": 11.677331504215333
+          },
+          {
+            "track": "Cristina Vane - So Easy",
+            "deltaDB": 0.5224451749311427,
+            "starryDB": 11.668516474450694,
+            "referenceDB": 11.146071299519551
+          },
+          {
+            "track": "The Mountaineering Club - Mallory",
+            "deltaDB": 0.5425071402419483,
+            "starryDB": 12.877195350338216,
+            "referenceDB": 12.334688210096267
+          },
+          {
+            "track": "The Easton Ellises (Baumi) - SDRNR",
+            "deltaDB": 0.5549440513920514,
+            "starryDB": 7.3710645727825055,
+            "referenceDB": 6.816120521390454
+          },
+          {
+            "track": "M.E.R.C. Music - Knockout",
+            "deltaDB": 0.5605178344001924,
+            "starryDB": 11.257118422728725,
+            "referenceDB": 10.696600588328533
+          },
+          {
+            "track": "Speak Softly - Like Horses",
+            "deltaDB": 0.7057462353281689,
+            "starryDB": 9.425995876453051,
+            "referenceDB": 8.720249641124882
+          },
+          {
+            "track": "Signe Jakobsen - What Have You Done To Me",
+            "deltaDB": 0.7066570343943681,
+            "starryDB": 12.043681819632098,
+            "referenceDB": 11.33702478523773
+          },
+          {
+            "track": "Al James - Schoolboy Facination",
+            "deltaDB": 0.7279826876602176,
+            "starryDB": 8.617687330359045,
+            "referenceDB": 7.8897046426988275
+          },
+          {
+            "track": "Carlos Gonzalez - A Place For Us",
+            "deltaDB": 0.7302007121570577,
+            "starryDB": 8.610704764144428,
+            "referenceDB": 7.88050405198737
+          },
+          {
+            "track": "Moosmusic - Big Dummy Shake",
+            "deltaDB": 0.7607148602748914,
+            "starryDB": 12.335491174952669,
+            "referenceDB": 11.574776314677777
+          },
+          {
+            "track": "Louis Cressy Band - Good Time",
+            "deltaDB": 0.7743840529219952,
+            "starryDB": 10.926021848114553,
+            "referenceDB": 10.151637795192558
+          },
+          {
+            "track": "Speak Softly - Broken Man",
+            "deltaDB": 0.7997205347098033,
+            "starryDB": 7.782457424687986,
+            "referenceDB": 6.982736889978183
+          },
+          {
+            "track": "The Easton Ellises - Falcon 69",
+            "deltaDB": 0.8740024682126437,
+            "starryDB": 6.691158412300694,
+            "referenceDB": 5.81715594408805
+          },
+          {
+            "track": "Arise - Run Run Run",
+            "deltaDB": 0.8948749221075314,
+            "starryDB": 13.036723053252494,
+            "referenceDB": 12.141848131144963
+          },
+          {
+            "track": "Little Chicago's Finest - My Own",
+            "deltaDB": 1.1233641963816012,
+            "starryDB": 12.732149942679884,
+            "referenceDB": 11.608785746298283
+          },
+          {
+            "track": "Nerve 9 - Pray For The Rain",
+            "deltaDB": 1.129331297281004,
+            "starryDB": 9.77892375287502,
+            "referenceDB": 8.649592455594016
+          },
+          {
+            "track": "Enda Reilly - Cur An Long Ag Seol",
+            "deltaDB": 1.475906639126336,
+            "starryDB": 13.305241288370073,
+            "referenceDB": 11.829334649243737
+          },
+          {
+            "track": "Sambasevam Shanmugam - Kaathaadi",
+            "deltaDB": 1.5895301989925823,
+            "starryDB": 15.656026165140219,
+            "referenceDB": 14.066495966147636
+          },
+          {
+            "track": "PR - Happy Daze",
+            "deltaDB": 2.6580779726293216,
+            "starryDB": 3.7747692146691403,
+            "referenceDB": 1.1166912420398187
+          },
+          {
+            "track": "The Sunshine Garcia Band - For I Am The Moon",
+            "deltaDB": 2.6927969027250427,
+            "starryDB": 13.276701486711532,
+            "referenceDB": 10.58390458398649
+          },
+          {
+            "track": "Lyndsey Ollard - Catching Up",
+            "deltaDB": 4.789909721318262,
+            "starryDB": 15.918368568047018,
+            "referenceDB": 11.128458846728757
+          }
+        ]
+      }
+    },
+    "CN8": {
+      "htdemucs": {
+        "count": 8,
+        "meanDeltaDB": 0.16099046728319238,
+        "medianDeltaDB": 0.12374543344400246,
+        "meanDeltaBootstrap95CI": [
+          -0.023589101712928995,
+          0.36672480672205776
+        ],
+        "wins": 5,
+        "losses": 3,
+        "winsOverPoint2DB": 3,
+        "lossesOverPoint2DB": 0,
+        "tracksAscendingDelta": [
+          {
+            "track": "XMASwu(吴骜) - 我想一个人呆一呆",
+            "deltaDB": -0.19982766667967544,
+            "starryDB": 3.8889191832149472,
+            "referenceDB": 4.088746849894623
+          },
+          {
+            "track": "葱香科学家（王悠然） - 舍得",
+            "deltaDB": -0.1265630897508334,
+            "starryDB": 11.107252545903242,
+            "referenceDB": 11.233815635654075
+          },
+          {
+            "track": "呆呆破 - 恶作剧",
+            "deltaDB": -0.05043727492051708,
+            "starryDB": 12.650722044705853,
+            "referenceDB": 12.70115931962637
+          },
+          {
+            "track": "汪川 - 找",
+            "deltaDB": 0.07618254631835786,
+            "starryDB": 6.432416493816548,
+            "referenceDB": 6.35623394749819
+          },
+          {
+            "track": "颜人中 - 嗜好",
+            "deltaDB": 0.17130832056964707,
+            "starryDB": 9.76173443096419,
+            "referenceDB": 9.590426110394542
+          },
+          {
+            "track": "郑润泽 - 如果呢",
+            "deltaDB": 0.2888763045125451,
+            "starryDB": 10.778142455280268,
+            "referenceDB": 10.489266150767723
+          },
+          {
+            "track": "赵栖兑 - 夏天的风",
+            "deltaDB": 0.4210797315501633,
+            "starryDB": 8.043535110257004,
+            "referenceDB": 7.6224553787068405
+          },
+          {
+            "track": "h3R3 - 忘不掉的你",
+            "deltaDB": 0.7073048666658517,
+            "starryDB": 7.834353160002316,
+            "referenceDB": 7.127048293336465
+          }
+        ]
+      },
+      "htdemucs_ft": {
+        "count": 8,
+        "meanDeltaDB": -0.08060055924382264,
+        "medianDeltaDB": -0.20191216356173491,
+        "meanDeltaBootstrap95CI": [
+          -0.2919753378858811,
+          0.16300152679146684
+        ],
+        "wins": 3,
+        "losses": 5,
+        "winsOverPoint2DB": 2,
+        "lossesOverPoint2DB": 4,
+        "tracksAscendingDelta": [
+          {
+            "track": "XMASwu(吴骜) - 我想一个人呆一呆",
+            "deltaDB": -0.41115677684331375,
+            "starryDB": 3.8889191832149472,
+            "referenceDB": 4.300075960058261
+          },
+          {
+            "track": "呆呆破 - 恶作剧",
+            "deltaDB": -0.3651289727568052,
+            "starryDB": 12.650722044705853,
+            "referenceDB": 13.015851017462658
+          },
+          {
+            "track": "葱香科学家（王悠然） - 舍得",
+            "deltaDB": -0.3521699734106498,
+            "starryDB": 11.107252545903242,
+            "referenceDB": 11.459422519313891
+          },
+          {
+            "track": "颜人中 - 嗜好",
+            "deltaDB": -0.28313890161554767,
+            "starryDB": 9.76173443096419,
+            "referenceDB": 10.044873332579737
+          },
+          {
+            "track": "郑润泽 - 如果呢",
+            "deltaDB": -0.12068542550792216,
+            "starryDB": 10.778142455280268,
+            "referenceDB": 10.89882788078819
+          },
+          {
+            "track": "汪川 - 找",
+            "deltaDB": 0.007198697527168285,
+            "starryDB": 6.432416493816548,
+            "referenceDB": 6.425217796289379
+          },
+          {
+            "track": "赵栖兑 - 夏天的风",
+            "deltaDB": 0.2940114093153907,
+            "starryDB": 8.043535110257004,
+            "referenceDB": 7.749523700941613
+          },
+          {
+            "track": "h3R3 - 忘不掉的你",
+            "deltaDB": 0.5862654693410985,
+            "starryDB": 7.834353160002316,
+            "referenceDB": 7.248087690661218
+          }
+        ]
+      }
+    }
+  },
+  "backendParity": {
+    "htdemucs": {
+      "durationSec": 7.8,
+      "maxAbsDifference": 0.001296401023864746,
+      "waveformSNRDB": 76.5287711484675
+    },
+    "htdemucs_ft": {
+      "durationSec": 7.8,
+      "maxAbsDifference": 0.0006352663040161133,
+      "waveformSNRDB": 83.25320609700101
+    }
+  },
+  "starryVsArchivedMaxAbsSDRDeltaDB": 0.0005483924910798521,
+  "independentSpeed": {
+    "htdemucs": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.523716472710173,
+      "medianInferSecPer60s": 7.52744479291141,
+      "realtimeFactor": 7.974782172830467,
+      "minRealtimeFactor": 7.969803168218579,
+      "maxRealtimeFactor": 7.98372615007974
+    },
+    "htdemucs_ft": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.529110888640086,
+      "medianInferSecPer60s": 7.525924831628799,
+      "realtimeFactor": 7.969068444791793,
+      "minRealtimeFactor": 7.903767632859262,
+      "maxRealtimeFactor": 8.03203008434568
+    },
+    "starry-stream": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.495744874700904,
+      "medianInferSecPer60s": 7.4848001673817635,
+      "realtimeFactor": 8.004541376869383,
+      "minRealtimeFactor": 7.972788254264808,
+      "maxRealtimeFactor": 8.02478441395448
+    }
+  }
+}

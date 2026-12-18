@@ -1,0 +1,12 @@
+{
+  "htdemucs": {
+    "durationSec": 7.8,
+    "maxAbsDifference": 0.001296401023864746,
+    "waveformSNRDB": 76.5287711484675
+  },
+  "htdemucs_ft": {
+    "durationSec": 7.8,
+    "maxAbsDifference": 0.0006352663040161133,
+    "waveformSNRDB": 83.25320609700101
+  }
+}

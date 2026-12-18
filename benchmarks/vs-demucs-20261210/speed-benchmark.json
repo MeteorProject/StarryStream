@@ -1,0 +1,128 @@
+{
+  "protocol": "60s same clip, 3 warm repeats, rotated order, no concurrent evaluation process",
+  "clip": {
+    "track": "AM Contra - Heart Peripheral",
+    "startSec": 25,
+    "durationSec": 60,
+    "sourceSHA256": "e0d5207f304fb466f8a93ce79011c8c52439476b64c34818c0944df65f4c9ede",
+    "pcmFloat32SHA256": "822590a62b5ef91141f09e9284a4efaf62507fe6f1719fe6fd7912e1adb3ad84"
+  },
+  "metadata": {
+    "htdemucs": {
+      "weightSHA256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+      "device": "mps",
+      "precision": "float32",
+      "shifts": 1,
+      "overlap": 0.25,
+      "vocalMemberOnly": false
+    },
+    "htdemucs_ft": {
+      "weightSHA256": "f3cf25b222c4eed7cd49dd8b2c9597d50c18bd154090f7b919cfa5f93cf22c49",
+      "device": "mps",
+      "precision": "float32",
+      "shifts": 1,
+      "overlap": 0.25,
+      "vocalMemberOnly": true
+    },
+    "starry-stream": {
+      "weightSHA256": "8354efd9aee0d0d5ee4ab330a2d4baccab595eaa0edbd02edf9dd0e66c52b658",
+      "computeUnits": "cpuAndNeuralEngine",
+      "chunkFrames": 2,
+      "lookaheadFrames": 3
+    }
+  },
+  "measurements": [
+    {
+      "model": "starry-stream",
+      "round": 1,
+      "audioSec": 60.0,
+      "inferSec": 7.476836374029517,
+      "realtimeFactor": 8.02478441395448
+    },
+    {
+      "model": "htdemucs",
+      "round": 1,
+      "audioSec": 60.0,
+      "inferSec": 7.515287833288312,
+      "realtimeFactor": 7.98372615007974
+    },
+    {
+      "model": "htdemucs_ft",
+      "round": 1,
+      "audioSec": 60.0,
+      "inferSec": 7.470091542229056,
+      "realtimeFactor": 8.03203008434568
+    },
+    {
+      "model": "htdemucs_ft",
+      "round": 2,
+      "audioSec": 60.0,
+      "inferSec": 7.525924831628799,
+      "realtimeFactor": 7.9724421041041
+    },
+    {
+      "model": "starry-stream",
+      "round": 2,
+      "audioSec": 60.0,
+      "inferSec": 7.4848001673817635,
+      "realtimeFactor": 8.016246079818645
+    },
+    {
+      "model": "htdemucs",
+      "round": 2,
+      "audioSec": 60.0,
+      "inferSec": 7.52744479291141,
+      "realtimeFactor": 7.970832287803952
+    },
+    {
+      "model": "htdemucs",
+      "round": 3,
+      "audioSec": 60.0,
+      "inferSec": 7.528416791930795,
+      "realtimeFactor": 7.969803168218579
+    },
+    {
+      "model": "htdemucs_ft",
+      "round": 3,
+      "audioSec": 60.0,
+      "inferSec": 7.591316292062402,
+      "realtimeFactor": 7.903767632859262
+    },
+    {
+      "model": "starry-stream",
+      "round": 3,
+      "audioSec": 60.0,
+      "inferSec": 7.525598082691431,
+      "realtimeFactor": 7.972788254264808
+    }
+  ],
+  "summary": {
+    "htdemucs": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.523716472710173,
+      "medianInferSecPer60s": 7.52744479291141,
+      "realtimeFactor": 7.974782172830467,
+      "minRealtimeFactor": 7.969803168218579,
+      "maxRealtimeFactor": 7.98372615007974
+    },
+    "htdemucs_ft": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.529110888640086,
+      "medianInferSecPer60s": 7.525924831628799,
+      "realtimeFactor": 7.969068444791793,
+      "minRealtimeFactor": 7.903767632859262,
+      "maxRealtimeFactor": 8.03203008434568
+    },
+    "starry-stream": {
+      "repeats": 3,
+      "audioSec": 180.0,
+      "meanInferSecPer60s": 7.495744874700904,
+      "medianInferSecPer60s": 7.4848001673817635,
+      "realtimeFactor": 8.004541376869383,
+      "minRealtimeFactor": 7.972788254264808,
+      "maxRealtimeFactor": 8.02478441395448
+    }
+  }
+}

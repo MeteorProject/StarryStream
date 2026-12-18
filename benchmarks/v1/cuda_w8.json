@@ -1,0 +1,309 @@
+{
+  "artifact": "models/starry-stream-v1-w8-cuda.pt",
+  "bytes": 9668178,
+  "sha256": "4186f5ec88728545b4494d292ff9bc9c2d4e1940fd0c658a9d74ecddcd7f4041",
+  "quantization": {
+    "scheme": "per_channel_symmetric_int8_w8a16",
+    "weightThreshold": 4096,
+    "computeDtype": "float16",
+    "quantizedLayers": 115,
+    "quantizedParams": 9144320,
+    "protectedFP16Params": 90961,
+    "totalParams": 9235281
+  },
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8"
+  },
+  "latency": {
+    "desktop_cuda_gpu": {
+      "gpuClass": "Desktop CUDA GPU",
+      "fp32_eager": {
+        "mode": "eager",
+        "unrollGRU": false,
+        "computeDtype": "float32",
+        "weightMiB": 35.44,
+        "peakVramMiB": 112.84,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 20.1925,
+        "p50Ms": 19.3219,
+        "p95Ms": 23.0581,
+        "p99Ms": 23.2946,
+        "realtimeFactor": 2.3
+      },
+      "fp32_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float32",
+        "weightMiB": 35.44,
+        "peakVramMiB": 130.28,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 1.8676,
+        "p50Ms": 1.8176,
+        "p95Ms": 1.9548,
+        "p99Ms": 1.9701,
+        "realtimeFactor": 24.87
+      },
+      "fp16_eager": {
+        "mode": "eager",
+        "unrollGRU": false,
+        "computeDtype": "float16",
+        "weightMiB": 17.73,
+        "peakVramMiB": 77.52,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 26.5351,
+        "p50Ms": 25.6108,
+        "p95Ms": 33.6502,
+        "p99Ms": 36.7828,
+        "realtimeFactor": 1.75
+      },
+      "fp16_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 17.73,
+        "peakVramMiB": 84.8,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 1.3017,
+        "p50Ms": 1.2636,
+        "p95Ms": 1.3588,
+        "p99Ms": 1.3649,
+        "realtimeFactor": 35.68
+      },
+      "w8_eager": {
+        "mode": "eager",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 77.52,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 30.0866,
+        "p50Ms": 29.5045,
+        "p95Ms": 33.4548,
+        "p99Ms": 35.1156,
+        "realtimeFactor": 1.54
+      },
+      "w8_cudagraph": {
+        "mode": "cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 84.8,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 2.5096,
+        "p50Ms": 2.5068,
+        "p95Ms": 2.5303,
+        "p99Ms": 2.5446,
+        "realtimeFactor": 18.51
+      },
+      "w8_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 82.71,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 1.0308,
+        "p50Ms": 1.0004,
+        "p95Ms": 1.0771,
+        "p99Ms": 1.0885,
+        "realtimeFactor": 45.05
+      }
+    },
+    "datacenter_cuda_gpu": {
+      "gpuClass": "Datacenter CUDA GPU",
+      "fp32_eager": {
+        "mode": "eager",
+        "unrollGRU": false,
+        "computeDtype": "float32",
+        "weightMiB": 35.44,
+        "peakVramMiB": 112.84,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 20.2501,
+        "p50Ms": 19.6941,
+        "p95Ms": 23.5972,
+        "p99Ms": 24.7888,
+        "realtimeFactor": 2.29
+      },
+      "fp32_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float32",
+        "weightMiB": 35.44,
+        "peakVramMiB": 130.44,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 3.2907,
+        "p50Ms": 3.2399,
+        "p95Ms": 4.0581,
+        "p99Ms": 4.0653,
+        "realtimeFactor": 14.11
+      },
+      "fp16_eager": {
+        "mode": "eager",
+        "unrollGRU": false,
+        "computeDtype": "float16",
+        "weightMiB": 17.73,
+        "peakVramMiB": 77.47,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 26.8111,
+        "p50Ms": 27.2742,
+        "p95Ms": 28.6927,
+        "p99Ms": 30.2637,
+        "realtimeFactor": 1.73
+      },
+      "fp16_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 17.73,
+        "peakVramMiB": 84.74,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 2.3664,
+        "p50Ms": 2.2395,
+        "p95Ms": 2.7812,
+        "p99Ms": 2.7873,
+        "realtimeFactor": 19.62
+      },
+      "w8_eager": {
+        "mode": "eager",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 77.52,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 34.5226,
+        "p50Ms": 34.0966,
+        "p95Ms": 39.6834,
+        "p99Ms": 47.0712,
+        "realtimeFactor": 1.35
+      },
+      "w8_cudagraph": {
+        "mode": "cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 84.8,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 5.0054,
+        "p50Ms": 5.0012,
+        "p95Ms": 5.0207,
+        "p99Ms": 5.0627,
+        "realtimeFactor": 9.28
+      },
+      "w8_compile_cudagraph": {
+        "mode": "compile_cudagraph",
+        "unrollGRU": true,
+        "computeDtype": "float16",
+        "weightMiB": 9.09,
+        "peakVramMiB": 82.71,
+        "chunkMsBudget": 46.4399,
+        "meanMs": 1.8704,
+        "p50Ms": 1.8135,
+        "p95Ms": 2.3081,
+        "p99Ms": 2.3286,
+        "realtimeFactor": 24.83
+      }
+    }
+  },
+  "quality74Tracks": {
+    "gpuClass": "Desktop CUDA GPU",
+    "w8": {
+      "CN8": {
+        "count": 8,
+        "meanVocalSDR": 8.796486084018367,
+        "medianVocalSDR": 8.879207931004341,
+        "meanAccompSDR": 12.549028947933762,
+        "meanSilentLeakDB": -39.09960895678084,
+        "realtimeFactor": 47.062573577919665
+      },
+      "JP8": {
+        "count": 8,
+        "meanVocalSDR": 8.218641349374598,
+        "medianVocalSDR": 7.918213822593479,
+        "meanAccompSDR": 12.074791539919087,
+        "meanSilentLeakDB": -56.28836152497039,
+        "realtimeFactor": 47.04837255439766
+      },
+      "MUSDB50": {
+        "count": 50,
+        "meanVocalSDR": 9.428938227133555,
+        "medianVocalSDR": 9.693095874465516,
+        "meanAccompSDR": 16.057315032619982,
+        "meanSilentLeakDB": -40.88162886701253,
+        "realtimeFactor": 46.99765110259749
+      },
+      "VOCALOID8": {
+        "count": 8,
+        "meanVocalSDR": 9.405514594633777,
+        "medianVocalSDR": 9.839383261723814,
+        "meanAccompSDR": 11.956413968772571,
+        "meanSilentLeakDB": -53.00306574730599,
+        "realtimeFactor": 46.261789350921084
+      }
+    },
+    "fp32": {
+      "CN8": {
+        "count": 8,
+        "meanVocalSDR": 8.805188847158675,
+        "medianVocalSDR": 8.888519600025287,
+        "meanAccompSDR": 12.557731711074071,
+        "meanSilentLeakDB": -39.50065445201671,
+        "realtimeFactor": 25.668753993822556
+      },
+      "JP8": {
+        "count": 8,
+        "meanVocalSDR": 8.220256332259758,
+        "medianVocalSDR": 7.921163701916689,
+        "meanAccompSDR": 12.076406522804245,
+        "meanSilentLeakDB": -56.242963243391216,
+        "realtimeFactor": 25.67369738002304
+      },
+      "MUSDB50": {
+        "count": 50,
+        "meanVocalSDR": 9.428676127263774,
+        "medianVocalSDR": 9.694495010991862,
+        "meanAccompSDR": 16.057052932750203,
+        "meanSilentLeakDB": -41.066273753129146,
+        "realtimeFactor": 25.623815121255873
+      },
+      "VOCALOID8": {
+        "count": 8,
+        "meanVocalSDR": 9.402215388698995,
+        "medianVocalSDR": 9.833874317479703,
+        "meanAccompSDR": 11.953114762837789,
+        "meanSilentLeakDB": -53.06856634624366,
+        "realtimeFactor": 25.658570503195534
+      }
+    },
+    "w8MinusFP32": {
+      "CN8": {
+        "meanW8MinusFP32DB": -0.0087027631403086,
+        "medianW8MinusFP32DB": -0.008779374661995298,
+        "maxAbsDeltaDB": 0.018035351907512265,
+        "minDeltaDB": -0.018035351907512265,
+        "maxDeltaDB": -0.001408695698692064
+      },
+      "JP8": {
+        "meanW8MinusFP32DB": -0.0016149828851602654,
+        "medianW8MinusFP32DB": -0.0019836025117641043,
+        "maxAbsDeltaDB": 0.00854055710863122,
+        "minDeltaDB": -0.00854055710863122,
+        "maxDeltaDB": 0.0050961398209841136
+      },
+      "MUSDB50": {
+        "meanW8MinusFP32DB": 0.0002620998697794308,
+        "medianW8MinusFP32DB": 0.0015069961659537334,
+        "maxAbsDeltaDB": 0.0467818886438911,
+        "minDeltaDB": -0.0467818886438911,
+        "maxDeltaDB": 0.01730744074901369
+      },
+      "VOCALOID8": {
+        "meanW8MinusFP32DB": 0.0032992059347812797,
+        "medianW8MinusFP32DB": 0.003079763014460113,
+        "maxAbsDeltaDB": 0.012441962541463347,
+        "minDeltaDB": -0.008566061526478208,
+        "maxDeltaDB": 0.012441962541463347
+      }
+    }
+  }
+}

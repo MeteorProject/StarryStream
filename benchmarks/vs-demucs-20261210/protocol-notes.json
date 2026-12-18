@@ -1,0 +1,8 @@
+{
+  "hardwareModel": "Mac16,10",
+  "memoryBytes": 34359738368,
+  "thermalWarningRecorded": false,
+  "performanceWarningRecorded": false,
+  "qualityScheduling": "htdemucs and htdemucs_ft run sequentially on MPS; StarryStream runs concurrently on ANE starting around htdemucs track 39",
+  "timingInterpretation": "Full-quality throughput reflects shared workload and desktop load. Primary speed comparison uses an independent rotated-order 60-second benchmark after all quality processes exit."
+}

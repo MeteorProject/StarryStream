@@ -1,0 +1,133 @@
+{
+  "datasetSHA256": "8dbde518c37778d0f3abef2d3dfab31cd6a3ba71f59ffeb18bfc83de62b86ee1",
+  "tracks": [
+    {
+      "group": "JP8",
+      "track": "LiSA - ソフィリア",
+      "frames": 12525922,
+      "quietResidualDB": -21.45,
+      "mixtureSHA256": "640ecb808dcc0fda76389d532c7951836a9a21c6991da5334a77ff31a4f6fa50",
+      "vocalsSHA256": "aaa8d9da72fb6a979b5612f5f77f69725c1ed8a2592c2475332ae99e0370f9ff"
+    },
+    {
+      "group": "JP8",
+      "track": "Mili - オリジン",
+      "frames": 8147916,
+      "quietResidualDB": -40.75,
+      "mixtureSHA256": "4765885fa35ef0102428b7770612ccc8319e9ae9f009c2643bde595bcea6a621",
+      "vocalsSHA256": "a5127f438f07adb7ad1967bc66012dfac49d0543b23f430e4c0324df0f8e2ef7"
+    },
+    {
+      "group": "JP8",
+      "track": "トゲナシトゲアリ - ダレモ",
+      "frames": 8227574,
+      "quietResidualDB": -21.7,
+      "mixtureSHA256": "9ce9847ad534143251bc439c2ba3bb826065e1f041a4035ee3923e1ea5e2f4bd",
+      "vocalsSHA256": "670db9e65ceea22a2afb26a63f88c1be839487991405130c5a673faae2beee63"
+    },
+    {
+      "group": "JP8",
+      "track": "内田彩 ／ 内田真礼 ／ 佐倉綾音 - Deep Blue Townへおいでよ",
+      "frames": 8742999,
+      "quietResidualDB": -19.03,
+      "mixtureSHA256": "d66183d36ef8c65ad9aaf8d9703fb94f922c4f4095a067b39803dfc6b16cc7c6",
+      "vocalsSHA256": "adb5999595bd66c6c236859725f91957e40aa77326a71a05ae44bb947efe9fbc"
+    },
+    {
+      "group": "JP8",
+      "track": "原田ひとみ ／ 茅野愛衣 ／ 小倉唯 - ココロ=ハレーション",
+      "frames": 11293755,
+      "quietResidualDB": -19.43,
+      "mixtureSHA256": "d7794d6137ea0f871811902d9e7fa274f7cb6baa744ff454f6e9883d03c00d20",
+      "vocalsSHA256": "89452cc08e4698eccd1513ab208698db31619212676a40e6b0a4aa199e7fc118"
+    },
+    {
+      "group": "JP8",
+      "track": "洲崎綾 - どこまでも響くハラショー",
+      "frames": 8899959,
+      "quietResidualDB": -19.69,
+      "mixtureSHA256": "eaed4435ae80d069b868e135c36c26f58470c5927edba4f47389aa3a6075b91d",
+      "vocalsSHA256": "e7c6da57d447a0e2ae868ced79f64c99b5e8cf9634eacafe737f0d2fdfc34c95"
+    },
+    {
+      "group": "JP8",
+      "track": "高橋李依 - ぼうやの夢よ",
+      "frames": 9189264,
+      "quietResidualDB": -18.21,
+      "mixtureSHA256": "43826bf9708694a722b3b2042b1db34513799dd3f1d1c4e507f72ae6eb51ca3a",
+      "vocalsSHA256": "bb8b17643dc8771243a246d1dac19c9cb549a17fe8c9c35fecc1df0fb2dbd16d"
+    },
+    {
+      "group": "JP8",
+      "track": "麻枝准 ／ やなぎなぎ - 夏凪ぎ",
+      "frames": 12298190,
+      "quietResidualDB": -21.57,
+      "mixtureSHA256": "6a3d79bb72cfead315e30fb6bb50c7f525f545557944bddc8122b369069b227b",
+      "vocalsSHA256": "37637782a7d708e1bfbfc6f4fe454ca4f146b82e369a209dfe01485a6cdf3e75"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "MoreanP ／ 洛天依Official - 寄夏予你",
+      "frames": 12916424,
+      "quietResidualDB": -28.27,
+      "mixtureSHA256": "92f6e5da357e279179a8951346330060020ad52ec8470a0af946340ab097741c",
+      "vocalsSHA256": "6adf4d9b3333c7cfa9cfe878b55de2880021f85da596e2e7e8ee06e4f0050635"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "kawahaze ／ 足立レイ - X-Ray (feat. 足立レイ)",
+      "frames": 9443484,
+      "quietResidualDB": -26.54,
+      "mixtureSHA256": "162a8a4e5d405b936c12068d9490245c3a9e835d25a9fc3f26c2cb3c0784f94c",
+      "vocalsSHA256": "28d97dbaacf7feb2d2a6d79318a3a8ae35df861e6334d1b656f5470d1328c204"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "sasakure.UK ／ GUMI - カラッポカラハート",
+      "frames": 8378937,
+      "quietResidualDB": -19.72,
+      "mixtureSHA256": "e95c3c103d44adc5950efadc17933f4af7cd95e092c8f5a313cc5a89df931a14",
+      "vocalsSHA256": "cf53995d1f035c6c88ab26a05f828c588ccb6a71d7adab955f61e8b335a21dc4"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "二藤部冬馬 ／ 初音ミク - looking for the lights of tomorrow　～虹が架かる町で～",
+      "frames": 8687620,
+      "quietResidualDB": -30.07,
+      "mixtureSHA256": "6a8f335a3a9d176b97d0a4097cd4ebe6ccf05486935d414895363dc3ab68cc0e",
+      "vocalsSHA256": "4551fdb2573d83d0a958fdc58a26699dca6f7d36de5c7be6587d180e9620c0e0"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "初音ミク - 未来teatime",
+      "frames": 9109182,
+      "quietResidualDB": -30.67,
+      "mixtureSHA256": "5290a51269bef3f108a6347316d304c4310c5177ecda8e5b7ff130c7a2444505",
+      "vocalsSHA256": "47af08428da9c47519e46fb8c25bfc10b22062cbfbea2297ac62d5d3b92cac18"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "可不 - クラクラ",
+      "frames": 7412736,
+      "quietResidualDB": -19.72,
+      "mixtureSHA256": "01bea1ef4bd069a55f0611be8f57a20f884b0e0b6edc17720fdaaeaf57cffec5",
+      "vocalsSHA256": "fa62ceccb55adabe0f00b1963e989a4f5f75e85f79543a80906e57b29da1384f"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "秋野绫子AyaKo ／ 鏡音リン ／ 鏡音レン - 笑顔色ジェミニ",
+      "frames": 9122925,
+      "quietResidualDB": -31.65,
+      "mixtureSHA256": "eb6eac1c68aa1dc28b17e15c3ea6ee4eb503acf1b45966cd71c8bd385e8e2535",
+      "vocalsSHA256": "529a9f9a04b83621461fe91cb16028492b2771b0b8cbc5245619c6fb0f6d48cd"
+    },
+    {
+      "group": "VOCALOID8",
+      "track": "稲葉曇 ／ 歌愛ユキ - アイペース",
+      "frames": 7797319,
+      "quietResidualDB": -17.22,
+      "mixtureSHA256": "99e5bcb532a77f93df484040a67f1d1e49779a23eea574b2a7edcd9c8b56b5f9",
+      "vocalsSHA256": "0a99da7237f679e8298d93601a3f5f864d2fba280ae8209790db3725a09486b3"
+    }
+  ]
+}

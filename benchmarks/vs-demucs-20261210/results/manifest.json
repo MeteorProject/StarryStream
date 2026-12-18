@@ -1,0 +1,429 @@
+{
+  "sha256": "cd2268546fd40722b3e9a419421356db9d993477ad2fea817c0fa8058a5b910d",
+  "tracks": [
+    {
+      "group": "MUSDB50",
+      "track": "AM Contra - Heart Peripheral",
+      "frames": 9265664,
+      "mixtureSHA256": "e0d5207f304fb466f8a93ce79011c8c52439476b64c34818c0944df65f4c9ede",
+      "vocalsSHA256": "d05062ec975e05a3be5f84d2f968e229f18f84e3f04292087fbef21729364896"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Al James - Schoolboy Facination",
+      "frames": 8843231,
+      "mixtureSHA256": "8eac63b82f0ed1acfed9d4f4eec6c51faa3b5d508aa7f4aca0e0cd0a5e0d7ad1",
+      "vocalsSHA256": "e712e0261ea8472ab677452db285beba2dba3963fd952c61f5ec4dc53b633388"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Angels In Amplifiers - I'm Alright",
+      "frames": 7920084,
+      "mixtureSHA256": "1126a4879c35744358724819e79bf2593ff505aa96349f43ac4e203b7da45cd5",
+      "vocalsSHA256": "a76f249fb2f7cfdb9adb70baa5eda78c55d18ad6efee9e77fe61f4df8b7db9e1"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Arise - Run Run Run",
+      "frames": 9675225,
+      "mixtureSHA256": "9b2a529d07461e18dd346f2754a28b4cb4abe2579c98306d858e2a1c771855c5",
+      "vocalsSHA256": "f004989f051460987ef1701a41ea90cee395f5df12c549c0e609af520f2cc006"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "BKS - Bulldozer",
+      "frames": 14863472,
+      "mixtureSHA256": "00ef8577951712e10a402a1eeda6a274449b30b479e28698742d5d8097a51682",
+      "vocalsSHA256": "66e2e833723f960e70acc20a6e411c631dc26267c08e636bcadedbaa3d3a47de"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "BKS - Too Much",
+      "frames": 9707512,
+      "mixtureSHA256": "6cff57b76182fcce9c221d9892272afafc8c68f723c3971e1b43fe42ca1ddd6e",
+      "vocalsSHA256": "5b612971d4f30e756d8d280429fa4f5f63e999ab225223d6ecf59839532f2475"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Ben Carrigan - We'll Talk About It All Tonight",
+      "frames": 11241562,
+      "mixtureSHA256": "77b4e32bbd35b6130898d970dc38796017762ad093b7e6d286615642353014b2",
+      "vocalsSHA256": "715118e4d4bd87f8bdc9b9f728d50bc9f2b7e8cfe483f00c2ab9ff76736c0c6a"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Bobby Nobody - Stitch Up",
+      "frames": 9757125,
+      "mixtureSHA256": "92f86f571e8d31f0c3fb766dc5038d9da14cde12f117d4c5687f11c7552ad964",
+      "vocalsSHA256": "a35cc8c462167345653f540802f24f96bcdc5c7909ccc4b06597c8afca016e7c"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Buitraker - Revo X",
+      "frames": 12163922,
+      "mixtureSHA256": "e2a0ce99f994519a1598908fb112520c94a3be63ecbf5a87c74953abc098b6c6",
+      "vocalsSHA256": "57fdbcbe3b10b6f03cc926f270d3096d787d2c008696df0f9ee630e61af3309f"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Carlos Gonzalez - A Place For Us",
+      "frames": 11034647,
+      "mixtureSHA256": "4d5692701e9bfcdeffa144e34c0829f26ec815713882bbc7ca15c05a0d055963",
+      "vocalsSHA256": "c749b7312c50039c06c2e4498bab5daa3f2eddd80319309ae963e5dba3eead87"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Cristina Vane - So Easy",
+      "frames": 11207306,
+      "mixtureSHA256": "a3f7e4be7b79942b6552fba38ef77bf2b7e954c41b6e979c832d1ad1cabfcc2e",
+      "vocalsSHA256": "83a22f0ef22c13ad3e278b7edf924647cb006b7d064d95ebbc5530ad4265919d"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Detsky Sad - Walkie Talkie",
+      "frames": 8400262,
+      "mixtureSHA256": "90b76c224cd7cc75aa7f98082c8ec6fc5556d77f17fd83dc63e43c0f09941442",
+      "vocalsSHA256": "716b485d458df2057377ebfb7a1672078f1ab149c7dd66b833e66e70e3aba3ab"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Enda Reilly - Cur An Long Ag Seol",
+      "frames": 8246503,
+      "mixtureSHA256": "6e230726fcbfe9e0c5334ba62af17761d596df391be8dfafa8cfce2e42591000",
+      "vocalsSHA256": "89c1410c939483971b9f810df7f7800f2e796202e8d823996aaac22894ec154d"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Forkupines - Semantics",
+      "frames": 12065091,
+      "mixtureSHA256": "602738a839bd904da8c46c19e1730a94a28b3fc808948f1920dd1a6159e03586",
+      "vocalsSHA256": "acd3ed23b77bd68d6baa68ac76290864cc813ecff9d17cede1b1f920ba68e050"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Georgia Wonder - Siren",
+      "frames": 18979538,
+      "mixtureSHA256": "8d71f08a8e1b87724982a0d447ce82c12ce2c006db5d1d013f0c785aaa1a0ac3",
+      "vocalsSHA256": "548e1f5cabb21d3a3bdadc55f03ed7bd75840fe50ae13611753bc269fa834027"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Girls Under Glass - We Feel Alright",
+      "frames": 13992103,
+      "mixtureSHA256": "ee4365990bb21c36e3fa401d02b7e254a45e66f6012966518951f4859d74716a",
+      "vocalsSHA256": "4e618fed29814088940c07c8a3598f6c1789fea611dcfafcb1686bbc90b385fa"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Hollow Ground - Ill Fate",
+      "frames": 6247828,
+      "mixtureSHA256": "1f0e425d0771a1c5f70daae96bfcdc424026c4519099ed7c974d7aac31c826ff",
+      "vocalsSHA256": "98c9fe4fe6e618ac618c6784eff7ca4abdbef6b7e41647c57ec1d756097590c7"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "James Elder & Mark M Thompson - The English Actor",
+      "frames": 9061369,
+      "mixtureSHA256": "6a843be15e5f1c8fca85f343b50703ff0e0a2d614fcaf52f9a42e5a3071749df",
+      "vocalsSHA256": "e57e9cdba4385aa0c1832f5dc791bbdd2aceb157269a29730404f82b2f48cddd"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Juliet's Rescue - Heartbeats",
+      "frames": 11803444,
+      "mixtureSHA256": "12bfe1edfcca5e9a6dfc34c75342f736fd8c54b63aab33271d425176a74150d5",
+      "vocalsSHA256": "45205101055962a47194964a8c6657d086a7b381d364438f1ef7978a1de494a9"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Little Chicago's Finest - My Own",
+      "frames": 12419072,
+      "mixtureSHA256": "ac00824544d7c84c1751727e7925baac4b7782ce3b3a17b2d0c8948158c32532",
+      "vocalsSHA256": "80591f0d614866375c4b7a62d1c655807f4996ec525ef5cbb9a58f873de1a9fb"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Louis Cressy Band - Good Time",
+      "frames": 12913425,
+      "mixtureSHA256": "841f0ae493c0e3d9fbba9878dda54ed1901b997294ba3575cd101159a5619916",
+      "vocalsSHA256": "30463004efb12d6d46e9831371b3bf436840c940f69e7c91cea56e4ad9fbcd79"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Lyndsey Ollard - Catching Up",
+      "frames": 10029600,
+      "mixtureSHA256": "34fff6aff1c019111a9c71029ed346081815f4381b10316756c1a82d89189645",
+      "vocalsSHA256": "250fe4d2bd3fd6ba9df9fa78ef3ff05994d5932462fcc1ee4adea7a7556b0895"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "M.E.R.C. Music - Knockout",
+      "frames": 11907000,
+      "mixtureSHA256": "11c44a219a4740c397e68c0b1904704a1eca7feffbd14e9d55aba6fb577c426e",
+      "vocalsSHA256": "4bb1af319093e821e15b53a90fb8199608d856cebb53a0f0d35a5529215f4fa7"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Moosmusic - Big Dummy Shake",
+      "frames": 8769600,
+      "mixtureSHA256": "3eb94886944c87eaf2f3e69cfd9f1fea15fc033903eb6c67a2979fb419e309bd",
+      "vocalsSHA256": "cd5b00a85d3effcc79aa60d935b677428373316d9e740fa707ae7e2a21fd79c5"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Motor Tapes - Shore",
+      "frames": 10880494,
+      "mixtureSHA256": "61e9c1e9902c76ac617c66761f24d9657e4eba939ca0ea491ac6c1b96b52fc59",
+      "vocalsSHA256": "53ef7a7ebaba9aba9187e9dc7b997911fff2d15f206e07fe1eb269ca228cd59d"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Mu - Too Bright",
+      "frames": 12002484,
+      "mixtureSHA256": "fe0ba2601cd6068ea0fb26c7d40a0a6193d38763ce98bde889792ffa683cf2e8",
+      "vocalsSHA256": "d22e9d7736ebd035c3f2c601cd12379d4a3c49252a8fe23e9abb5e3d8aeae600"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Nerve 9 - Pray For The Rain",
+      "frames": 15157800,
+      "mixtureSHA256": "3a2f1d2a85bc74a30589bc5d6af5cd90ff7b3ed4c85bb79a6c51efb3c552f1dd",
+      "vocalsSHA256": "ce19d8c14764680e01b2c9b49dead2d4531376281c9d20c079bc9964a49b11ec"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "PR - Happy Daze",
+      "frames": 7175168,
+      "mixtureSHA256": "d1d91337c3add297854e74bd1c31309dea5cfe608fd79d563695aa9a9f5f165a",
+      "vocalsSHA256": "3c1147cbdffa80b4a5dddc3e2d32498342559a829d2f122dd6a94d2b9f8670cf"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "PR - Oh No",
+      "frames": 3360177,
+      "mixtureSHA256": "2fdde4af052f91a0de57f0d7e8d665af4ca1e861e7c70416f93b36b8ab1e56be",
+      "vocalsSHA256": "7da04d55bb6e690ea819ff89e199141fc6e8a0f5e62adfc2d4c7cbebbbce91a3"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Punkdisco - Oral Hygiene",
+      "frames": 9772481,
+      "mixtureSHA256": "733fa7f639be998916ae8481e70cd6b62581a9f65aa696e1373cdeba26603ea7",
+      "vocalsSHA256": "5e7c3c205d00e55cc40657c6a23e115b509ea9f65e8dc0c3892fccd9c667ae39"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Raft Monk - Tiring",
+      "frames": 9360028,
+      "mixtureSHA256": "2d456e656ae01f50719513339ea27ea4ace5109cb30e8073b3601ed9c2f8e9d3",
+      "vocalsSHA256": "df9e1ef0f2b07fc65c009125e907a06e5a12bbec078297beafa2a56b0fcc66ab"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Sambasevam Shanmugam - Kaathaadi",
+      "frames": 14018484,
+      "mixtureSHA256": "a95b16d9618b62864b8efbd05d9daf97a3a1bef3a55e2092be91089a095f5385",
+      "vocalsSHA256": "9aa27993a1d6758c01f9a61256a067128495ee973bc2b747983048df3a82230f"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Secretariat - Borderline",
+      "frames": 12649892,
+      "mixtureSHA256": "808f6f3258c9ed9ad505f67b5f2492f192cefdbbed516a05d1914f075967d3c0",
+      "vocalsSHA256": "48d2c3e0fdc06471d0c3e26f012f03acc81eabbdb13c4e92337578b3c6dfd20d"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Secretariat - Over The Top",
+      "frames": 11073328,
+      "mixtureSHA256": "de684cfaa35abbf9795054eddf2ce5d4c62dddd5a53bf83b626f85a8d16f80db",
+      "vocalsSHA256": "d09933653976131ca3ae257225b2b58495461e51b5f0cf162772774bcbaad5ff"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Side Effects Project - Sing With Me",
+      "frames": 10746422,
+      "mixtureSHA256": "edae7ebcff6b3ba3a3a01d71bb21d7a67833685b1fc749f275141709e736b3a2",
+      "vocalsSHA256": "cacfcad173eb1ad6e4f6fccd520587c6026ec4597c5a3e305897e63183099f6a"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Signe Jakobsen - What Have You Done To Me",
+      "frames": 7823222,
+      "mixtureSHA256": "50cfe9a5b056bc6ba95f4e9416c2f3158350b854171a65403034e0b559279cf5",
+      "vocalsSHA256": "d6d6994100b62eb22d9fd337d9ff3f96d3c3bc460ee15297452b06a05391dd9b"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Skelpolu - Resurrection",
+      "frames": 17448735,
+      "mixtureSHA256": "cc1e097be9d78aaf630f0663020fc48287fadb1e696975d77295b8eb14166ff9",
+      "vocalsSHA256": "2d041d6f662e49ac1b57a64b236b8543db082c2f173fbc1ba8ffb489dc866d93"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Speak Softly - Broken Man",
+      "frames": 11164364,
+      "mixtureSHA256": "dead16d822d950b39e659680df1570a0b2aa5f0e856edb504b1559b4e942d3de",
+      "vocalsSHA256": "d178d987d8d1047c0f1f4ef2ce0f9f1b2465e5bdf41bc148d4dfe47bef144625"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Speak Softly - Like Horses",
+      "frames": 13788600,
+      "mixtureSHA256": "fb3f97407001dfb48266476ea9dcc4b8ed00fb244b8edc6c758ef37c4bb36668",
+      "vocalsSHA256": "f481e78c27ec6799b2a63fbb04e8c7afd9815df9cb832a0ca19aa26eebdc3d8c"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Doppler Shift - Atrophy",
+      "frames": 14616591,
+      "mixtureSHA256": "96528e34ddef71212397adb632f27e09ddf84e13713e26f1029b46fb74f4cd7d",
+      "vocalsSHA256": "01d141ef0d5007ac77dc255d4b9062cd70d193bd74c9372eae04473530b64d01"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Easton Ellises (Baumi) - SDRNR",
+      "frames": 10349568,
+      "mixtureSHA256": "515de086b55032e247686f7c66a35b7ffacd36339fca4690a4e443e8a35aa3b8",
+      "vocalsSHA256": "94239775b165e11402be16cf25b3167f4d5dc18d9420e8c9c2c2786aa1d920c3"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Easton Ellises - Falcon 69",
+      "frames": 10892288,
+      "mixtureSHA256": "999ad32bd3cef63f320e750c70158693aa80bda240c9efa0f6b6f9e7d36a472c",
+      "vocalsSHA256": "c348f1e58d09a3357bebc01cc220118739bb6fb295aa081a15f68abc5433ffae"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Long Wait - Dark Horses",
+      "frames": 13482293,
+      "mixtureSHA256": "dc893a1c99dbb0b985fdb2594b4f42cf97b050e1a7ea135d970d80a31696087a",
+      "vocalsSHA256": "02bc0bdc0c6504c9be727e373c33f4f5e225022a3d378122442ff62f38ec2305"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Mountaineering Club - Mallory",
+      "frames": 10780678,
+      "mixtureSHA256": "a0e97316302362efb0869a94dc5bcb7a8cbdfe18a71308488fb6fd70e8dd517d",
+      "vocalsSHA256": "02300c330f0fa0cd054a1ff0250935e07c09d673bcb441ce7b9d4226f3320b6c"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "The Sunshine Garcia Band - For I Am The Moon",
+      "frames": 14125083,
+      "mixtureSHA256": "69f8d3536397436b230e19c0006565ae5559b09efbb1892abddf360914e17904",
+      "vocalsSHA256": "51173c8c9ba5d31f48949baf91e99001f7141bb13626a972189406649518c80f"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Timboz - Pony",
+      "frames": 11159449,
+      "mixtureSHA256": "b8848708156fc26a8cb7f772530df8838ec92704902baafdf77e6c8603772b5c",
+      "vocalsSHA256": "a1b056c92146edd73d43f86bf7242a711ff45f9298a6b051edbccc98054116e4"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Tom McKenzie - Directions",
+      "frames": 7755103,
+      "mixtureSHA256": "77f9e18708a523cf42abc910118fbd7cc46c7cc1f221a1a0344d22a5f2d149ec",
+      "vocalsSHA256": "57d09425e7b2468ffe6bb5f4e6724d6aed317052895674e4ebc63e68c5b2eeb2"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Triviul feat. The Fiend - Widow",
+      "frames": 10368337,
+      "mixtureSHA256": "a64e654843e55efcb7863e65bce88fca2cb93f456ce4886bdf4c485912b2444f",
+      "vocalsSHA256": "bf52ed178dd57124972ebd4172965a1ab328c7088a9005e936acb5f770dd4623"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "We Fell From The Sky - Not You",
+      "frames": 9168272,
+      "mixtureSHA256": "f27e821d148ca393a0711b39b70628b496263dc676ebdf1e62927d6389b118bb",
+      "vocalsSHA256": "2e381834d4cc5f4d39f17a7cee8191bc82cfe546a09a65fe8b3c891e742c8d0b"
+    },
+    {
+      "group": "MUSDB50",
+      "track": "Zeno - Signs",
+      "frames": 10336331,
+      "mixtureSHA256": "28272111962b03b8c01d895e76536331c4b72377779543a7f1e61a921dbe63e4",
+      "vocalsSHA256": "bdd294b9fda96db2e38822eadfa76d4bbc5336d959d5f9d927a3c9d905b1aa96"
+    },
+    {
+      "group": "CN8",
+      "track": "XMASwu(吴骜) - 我想一个人呆一呆",
+      "frames": 7035955,
+      "mixtureSHA256": "95c046f629c87bf39b3c8b4f67c51a3a6e18778d13d7bc402e187153d33ff4c9",
+      "vocalsSHA256": "bd849d099525ffc03e353282c591b4551a091c44daf62cb159dc09b1133ce586"
+    },
+    {
+      "group": "CN8",
+      "track": "h3R3 - 忘不掉的你",
+      "frames": 7592870,
+      "mixtureSHA256": "0e6d9edb955449499c619becec0e4f68726946f0e2d41091959a368c83874558",
+      "vocalsSHA256": "7183b1871ad2fc4fd046d5300469947700710caa2131066de419700ab9ca7547"
+    },
+    {
+      "group": "CN8",
+      "track": "呆呆破 - 恶作剧",
+      "frames": 9036072,
+      "mixtureSHA256": "4923e8fe9e4c55d360c48f9856356ce813a1a7d11fd5621544c138b32065290b",
+      "vocalsSHA256": "be9fc4fca3f8425c567baac3bb94fde7bbfb3d2782f73adf74c239af0a833ca3"
+    },
+    {
+      "group": "CN8",
+      "track": "汪川 - 找",
+      "frames": 9907117,
+      "mixtureSHA256": "30c8571b192b646847fc1d6c9c78c9c78ebdfb56d9f894ab112e94367265169b",
+      "vocalsSHA256": "08f9dcb2cfa05b1438018c9d6590033efa8e4e009aa28908f7b51335c31c6a09"
+    },
+    {
+      "group": "CN8",
+      "track": "葱香科学家（王悠然） - 舍得",
+      "frames": 11560080,
+      "mixtureSHA256": "174fbef4e3d29e2b6fcaeeac19fd23c1f66b5b02f4593aff01222cb8e0a13c99",
+      "vocalsSHA256": "885808912e1fc5b888dec6364f768319e8c0b38df2dcc838a43f22caf8888975"
+    },
+    {
+      "group": "CN8",
+      "track": "赵栖兑 - 夏天的风",
+      "frames": 10496399,
+      "mixtureSHA256": "b57008f66067c7d2fb9adc96f9eb49e2bcf9b977dcfa6de7ba1967a94682e393",
+      "vocalsSHA256": "9b80b46b865d76d52523b7601c719a221ce13034f28b508b33a1fb7edb8ca5a9"
+    },
+    {
+      "group": "CN8",
+      "track": "郑润泽 - 如果呢",
+      "frames": 11357184,
+      "mixtureSHA256": "aa1a039983c1e13117f44d7f28ea87cbdab2dfbab23f4a2873ef667e87105f2a",
+      "vocalsSHA256": "54c15799f04d2f9cb742f0147f871973899648f0f3d538e044ef54bf8f9336cc"
+    },
+    {
+      "group": "CN8",
+      "track": "颜人中 - 嗜好",
+      "frames": 12529427,
+      "mixtureSHA256": "aa680c19669ed3c4c22ece52548f9d7848efbb203bdc6c4207a47c8c088299e4",
+      "vocalsSHA256": "3bf8bfd813cd1bfccd54c0ee9b83eeba87db87f7c222aea5e45c4f5900984e1d"
+    }
+  ],
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.6.3.2)]",
+    "processor": "Apple M4",
+    "mpsAvailable": true,
+    "threads": 4,
+    "packages": {
+      "torch": "2.8.0",
+      "torchaudio": "2.8.0",
+      "demucs": "4.0.1",
+      "coremltools": "9.0",
+      "numpy": "2.5.5",
+      "scipy": "1.16.3",
+      "soundfile": "0.13.1"
+    }
+  },
+  "scorerSHA256": "324d882c892d45b5329d0478d6028af310158c5621e14aebbcb2983070b613ff",
+  "stftSHA256": "e5d78a675d16db67a911074c8941f337398ea5f4bc894bd07188efddd5229249"
+}

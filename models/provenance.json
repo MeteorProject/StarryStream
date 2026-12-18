@@ -1,0 +1,84 @@
+{
+  "name": "StarryStream",
+  "version": "v1",
+  "architecture": "StarryStream-SCNet v1 (F_bot=96, C=(32,64,192), L=8, H=6, LA=(2,4,6,7), W=64, GQA2, L_la=3, 9.235M inference params)",
+  "license": "Modified MIT License",
+  "licenseFile": "LICENSE",
+  "attribution": "Powered by StarryStream by Mrs4s",
+  "sampleRate": 44100,
+  "channels": 2,
+  "fftSize": 4096,
+  "hop": 1024,
+  "window": "periodic_hann",
+  "normalizedSTFT": true,
+  "bins": 2049,
+  "chunkFrames": 2,
+  "lookaheadFrames": 3,
+  "modelDelaySamples": 6144,
+  "realtimeDelaySamples": 8192,
+  "residualDecibels": -15.0,
+  "residualCorrelation": 0.08,
+  "benchmarks": {
+    "musdb18hq_test_50_vocal_sdr_db": 9.426,
+    "musdb18hq_test_50_vocal_sdr_median_db": 9.685,
+    "musdb18hq_test_50_accomp_sdr_db": 16.054,
+    "musdb18hq_test_50_silent_leak_db": -40.727,
+    "cn8_blind_vocal_sdr_db": 8.812,
+    "cn8_blind_vocal_sdr_median_db": 8.903,
+    "cn16_blind_vocal_sdr_db": 8.642,
+    "jp8_blind_vocal_sdr_db": 8.217,
+    "jp8_blind_vocal_sdr_median_db": 7.913,
+    "vocaloid8_blind_vocal_sdr_db": 9.405,
+    "vocaloid8_blind_vocal_sdr_median_db": 9.834,
+    "m4_ane_chunk_p99_ms": 5.75,
+    "m4_ane_realtime_factor": 8.29,
+    "m4_ane_independent_60s_realtime_factor": 8.00,
+    "cuda_w8_desktop_gpu_chunk_p99_ms": 1.09,
+    "cuda_w8_desktop_gpu_realtime_factor": 45.05,
+    "cuda_w8_datacenter_gpu_chunk_p99_ms": 2.33,
+    "cuda_w8_datacenter_gpu_realtime_factor": 24.83,
+    "cuda_w8_musdb50_delta_vs_fp32_db": 0.0003
+  },
+  "artifacts": {
+    "coreml_mlstate_w8": {
+      "path": "StarryStream.mlpackage",
+      "stateMode": "mlstate",
+      "minimumMacOS": "15.0",
+      "precision": "w8_protected_fp16",
+      "computeUnits": "cpuAndNeuralEngine",
+      "packageBytes": 10381404,
+      "files": {
+        "Data/com.apple.CoreML/model.mlmodel": "468258bda1c02c8ada842c88c6b6d8de5951fdfb4cd69e8424e12014aa67372c",
+        "Data/com.apple.CoreML/weights/weight.bin": "8354efd9aee0d0d5ee4ab330a2d4baccab595eaa0edbd02edf9dd0e66c52b658",
+        "Manifest.json": "7d6d0eaa4dc67c472ed954f956a47eba99d328a85db740065c102ae69356fadb"
+      }
+    },
+    "coreml_explicit_macos14_w8": {
+      "path": "StarryStream-macOS14.mlpackage",
+      "stateMode": "explicit",
+      "minimumMacOS": "14.0",
+      "precision": "w8_protected_fp16",
+      "computeUnits": "cpuAndNeuralEngine",
+      "packageBytes": 10379393,
+      "files": {
+        "Data/com.apple.CoreML/model.mlmodel": "72d6693417070c07a45c049014f2744504a02aafb933c8e3fe3696b4eccc5970",
+        "Data/com.apple.CoreML/weights/weight.bin": "be64f80126a4261a8f84fea5f9632b49a307825542b5c0385d7997d9a516980a",
+        "Manifest.json": "9dacf13943e4f7f9bffc78a2bf93ab3d1cb74c0ddc730119479d1825cae7d95e"
+      }
+    },
+    "pytorch_cuda_w8": {
+      "path": "starry-stream-v1-w8-cuda.pt",
+      "precision": "w8a16_protected_int8",
+      "weightThreshold": 4096,
+      "computeDtype": "float16",
+      "bytes": 9668178,
+      "sha256": "4186f5ec88728545b4494d292ff9bc9c2d4e1940fd0c658a9d74ecddcd7f4041"
+    },
+    "pytorch_fp32": {
+      "path": "starry-stream-v1.pt",
+      "precision": "fp32",
+      "bytes": 37255149,
+      "sha256": "c02853ad16d929073114a53f604706ac026f42037acb8d623bfad4ed222e247b"
+    }
+  }
+}
